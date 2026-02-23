@@ -1,0 +1,18 @@
+"use client";
+import Navbar from "./Navbar";
+import MobileNavbar from "./MobileNavbar";
+import { useState } from "react";
+
+const ResponsiveNav = () => {
+  const [showNav, setShowNav] = useState(false);
+  const openNavHandler = () => setShowNav(true);
+  const closeNavHandler = () => setShowNav(false);
+  return (
+    <div>
+      <Navbar openNav={openNavHandler} />
+      <MobileNavbar showNav={showNav} closeNav={closeNavHandler} />
+    </div>
+  );
+};
+
+export default ResponsiveNav;
