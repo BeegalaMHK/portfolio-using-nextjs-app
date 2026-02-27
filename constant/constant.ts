@@ -1,5 +1,14 @@
 import { BiBadge } from "react-icons/bi";
-import { FaCodepen, FaReact } from "react-icons/fa";
+import { FaCodepen, FaNodeJs, FaReact } from "react-icons/fa";
+import {
+  SiBootstrap,
+  SiJavascript,
+  SiNextdotjs,
+  SiReact,
+  SiRedux,
+  SiTailwindcss,
+  SiTypescript,
+} from "react-icons/si";
 
 export const NavLinks = [
   {
@@ -92,5 +101,48 @@ export const education = [
     Icon: FaReact,
     role: "High School",
     date: "2016",
+  },
+];
+
+export const skills = [
+  {
+    name: "REACT JS",
+    icon: SiReact,
+    percentage: 89,
+  },
+  {
+    name: "NEXT JS",
+    icon: SiNextdotjs,
+    percentage: 89,
+  },
+  {
+    name: "JAVASCRIPT",
+    icon: SiJavascript,
+    percentage: 89,
+  },
+  {
+    name: "NODE JS",
+    icon: FaNodeJs,
+    percentage: 89,
+  },
+  {
+    name: "REDUX",
+    icon: SiRedux,
+    percentage: 89,
+  },
+  {
+    name: "TYPESCRIPT",
+    icon: SiTypescript,
+    percentage: 89,
+  },
+  {
+    name: "TAILWIND CSS",
+    icon: SiTailwindcss,
+    percentage: 89,
+  },
+  {
+    name: "BOOTSTRAP",
+    icon: SiBootstrap,
+    percentage: 89,
   },
 ];
